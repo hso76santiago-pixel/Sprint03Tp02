@@ -12,7 +12,7 @@ class superHeroRepository extends IRepository {
     }
 
     async buscarPorAtributo(atributo, valor) {
-        const query = { [atributo]: new RegExp(valor, 'i') }; // 'i' para que no importe mayúsculas/minúsculas
+        const query = { [atributo]: valor };
         return await SuperHero.find(query);
     }
 
